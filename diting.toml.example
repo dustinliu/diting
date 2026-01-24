@@ -1,0 +1,41 @@
+# Diting Configuration Example
+#
+# Copy this file to diting.toml and customize the settings.
+
+# OpenTelemetry configuration
+[otel]
+# OTLP collector endpoint
+endpoint = "http://localhost:4317"
+
+# Export protocol: "grpc" or "http"
+protocol = "grpc"
+
+# Metrics export interval (format: "30s", "1m", "5m")
+export_interval = "1m"
+
+# Service name for metrics attribution
+service_name = "diting"
+
+
+# Target endpoints to monitor
+# Each target requires: name, url
+# Optional: interval (default: 5m), timeout (default: 10s)
+
+[[targets]]
+name = "example-api"
+url = "https://api.example.com/health"
+interval = "5m"
+timeout = "10s"
+
+[[targets]]
+name = "example-website"
+url = "https://www.example.com"
+interval = "5m"
+timeout = "15s"
+
+# Add more targets as needed:
+# [[targets]]
+# name = "another-service"
+# url = "https://another-service.example.com/healthz"
+# interval = "1m"
+# timeout = "5s"

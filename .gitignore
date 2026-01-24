@@ -23,3 +23,8 @@ target
 # Claude Code local files
 .claude/
 .sessions/
+
+
+# Added by cargo
+
+/target
