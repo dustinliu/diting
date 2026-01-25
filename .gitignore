@@ -28,3 +28,7 @@ target
 # Added by cargo
 
 /target
+
+# Coverage
+coverage.txt
+lcov.info
